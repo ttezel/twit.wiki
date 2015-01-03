@@ -12,9 +12,6 @@ _Explanations:_ current JavaScript implementations follow the [IEEE 754 standard
 
 This allows to store at most 53 bits, thus being too small to store Twitter ids which are 64 bit unsigned integers. Therefore when the Twitter API messages are parsed (using `JSON.parse`), it only stores a numeric approximation of the tweet id. The precise value is still accessible at `tweet.id_str` as a string (hence unaltered).
 
-Read more on this topic:
-
-- [Twitter article](https://dev.twitter.com/overview/api/twitter-ids-json-and-snowflake) about this flaw
-- [W3School page](http://www.w3schools.com/js/js_numbers.asp) on JavaScript numbers
+Read more on this topic with this [Twitter article](https://dev.twitter.com/overview/api/twitter-ids-json-and-snowflake).
 
 If you really need to support huge numbers, look forward for libraries like [bignumbers.js](https://github.com/MikeMcl/bignumber.js) and rely on `tweet.id_str`.
