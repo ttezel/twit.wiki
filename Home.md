@@ -1,1 +1,1 @@
-Welcome to the twit wiki!
+- [FAQ](https://github.com/ttezel/twit/wiki/Frequently-Asked-Questions)
