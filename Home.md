@@ -1,1 +1,1 @@
-- [FAQ](https://github.com/ttezel/twit/wiki/Frequently-Asked-Questions)
+- [FAQ](https://github.com/ttezel/twit/wiki/FAQ)
