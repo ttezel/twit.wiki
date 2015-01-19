@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-## Why doesn't `tweet.id` contain the correct id? ([#126](https://github.com/ttezel/twit/issues/126#issuecomment-68569460))
+## Why doesn't `tweet.id` contain the correct id? ([#126](https://github.com/ttezel/twit/issues/126))
 
 _TLDR:_ JavaScript does not support such big numbers without losing precision, do use `tweet.id_str` instead.
 
