@@ -4,7 +4,7 @@
 它可以自动化测试REST API并生成精美的测试报告，同时基于测试过的历史数据，可以生成精美的REST API文档。
 
 # Steps
-#### 1. Download JAR: [*`restclient-1.2.jar`*](https://github.com/Wisdom-Projects/rest-client/blob/master/tools/restclient-1.2.jar);
+#### 1. Download JAR: [*`restclient-1.2.zip`*](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip);
    下载JAR包[`restclient-1.2.jar`](https://github.com/Wisdom-Projects/rest-client/blob/master/tools/restclient-1.2.jar)；
 
 #### 2. Install `Java 1.7` or higher version;
